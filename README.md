@@ -9,3 +9,5 @@ Even when LLM-based agents produce visually effective charts, cautions Microsoft
 **Code** <a href="https://github.com/tedconway/mwsug2026_sgplotly/blob/main/code/mwsug2026_dv_102_sgplotly.ipynb">ipynb</a>
 #### Interactive Plotly Chart Examples on GitHub Pages
 1\. [NBA Salary Sunburst Plot](https://tedconway.github.io/mwsug2026_sgplotly/nba_sunburst.html)&nbsp;&nbsp;2. [NBA Salary Icicle Plot](https://tedconway.github.io/mwsug2026_sgplotly/nba_icicle.html)&nbsp;&nbsp;3. [NBA Salary Treemap Plot](https://tedconway.github.io/mwsug2026_sgplotly/nba_treemap.html)
+#### 
+![goals](images/SGPLOTLY_GOALS.png)
